@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: var(--dp-font-family);
+  color: var(--dp-color-text);
+  background-color: var(--dp-color-bg-muted);
+}
+
+.demo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dp-spacing-md);
+  align-items: flex-start;
+  padding: 3rem;
+  max-width: 32rem;
+
+  &__title {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+
+  &__subtitle {
+    margin: 0;
+    padding: var(--dp-spacing-sm) 0;
+    color: var(--dp-color-text-muted);
+  }
+
+  &__output code {
+    padding: var(--dp-spacing-sm) var(--dp-spacing-md);
+    margin-left: var(--dp-spacing-sm);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background-color: var(--dp-color-bg);
+    border: 1px solid var(--dp-color-border);
+    border-radius: var(--dp-radius-sm);
+  }
+}

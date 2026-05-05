@@ -1,0 +1,65 @@
+.dp-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dp-spacing-xs);
+
+  &__weekdays,
+  &__days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: var(--dp-grid-gap);
+  }
+
+  &__weekday {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: var(--dp-cell-size);
+    font-size: var(--dp-font-size-small);
+    font-weight: 600;
+    color: var(--dp-color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  &__day {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: var(--dp-cell-size);
+    font: inherit;
+    color: var(--dp-color-text);
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: var(--dp-radius-sm);
+    cursor: pointer;
+    transition:
+      background-color var(--dp-transition),
+      color var(--dp-transition),
+      border-color var(--dp-transition);
+
+    &:hover {
+      background-color: var(--dp-color-bg-muted);
+    }
+
+    &--outside {
+      color: var(--dp-color-text-muted);
+    }
+
+    &--today {
+      border-color: var(--dp-color-today-ring);
+    }
+
+    &--selected {
+      background-color: var(--dp-color-accent);
+      color: var(--dp-color-accent-contrast);
+      border-color: var(--dp-color-accent);
+    }
+
+    &--focused,
+    &:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 2px var(--dp-color-focus-ring);
+    }
+  }
+}
